@@ -28,7 +28,7 @@ Hi! I'm indoc and I'm passionate about making things. I sit somewhere in the int
 
 ## :nerd_face: Stats
 
-[![Indoct's Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=indoct&layout=compact&hide_border=true&bg_color=2d333b&title_color=93f0a3&text_color=f5fcff)](https://github.com/anuraghazra/github-readme-stats)
+[![Indoct's Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=indoct&layout=compact&hide_border=true&bg_color=2d333b&title_color=93f0a3&text_color=f5fcff)](https://github.com/anuraghazra/github-readme-stats)
 
 
 ## :speech_balloon: Contact
